@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Order Placed</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #c2188b, #7b1fa2);
+}
+
+/* Glass Card */
+.success-box {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 70px 60px;
+    text-align: center;
+    border-radius: 20px;
+    color: #fff;
+    width: 400px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    animation: fadeIn 1s ease;
+}
+
+/* Animated Circle */
+.success-icon {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 25px;
+    background: #fff;
+    color: #c2188b;
+    font-size: 45px;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: pop 0.6s ease;
+}
+
+.success-box h1 {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.success-box p {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+/* Button */
+.success-btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: #c2188b;
+    color: #fff;
+    padding: 14px 40px;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 40px;
+    transition: all 0.3s ease;
+}
+
+.success-btn:hover {
+    background: #b01773;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(0);
+    }
+    80% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="success-box">
+    <h1>Order Placed!</h1>
+    <p>Your Automotive Parts are on the Way<br>
+    Thank you for choosing JAW AUTOMOTIVE.</p>
+    <a href="products.html" class="success-btn">Continue Shopping</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Order</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar"></div>
+
+<nav class="navbar">
+    <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="index.html" class="logout-btn">Logout</a></li>
+    </ul>
+    <h2 class="logo">JAW AUTOMOTIVE</h2>
+</nav>
+
+<section class="products-container">
+    <h1 class="products-title">ORDER DETAILS</h1>
+
+    <div class="login-box" style="max-width:600px; margin:auto;">
+
+        <form action="orderplaced.html">
+
+            <input type="text" name="fullname" placeholder="Full Name" required>
+            <input type="text" name="contact" placeholder="Contact Number" required>
+            <input type="text" name="address" placeholder="Complete Address" required>
+
+            <select name="product">
+                <option value="">Select Product</option>
+                <option value="front-bumper">FRONT BUMPER - €899.00</option>
+                <option value="rear-bumper">REAR BUMPER - €499.00</option>
+                <option value="roof-fin">ROOF FIN - €104.00</option>
+                <option value="side-skirts">SIDE SKIRTS - €179.00</option>
+                <option value="spoilers">SPOILERS - €234.00</option>
+                <option value="front-fender">FRONT FENDER - €399.00</option>
+            </select>
+
+            <input type="number" name="quantity" value="1" min="1" required>
+
+            <div class="payment-method">
+    <p class="payment-title">Payment Method</p>
+
+    <label class="radio-option">
+        <input type="radio" name="payment" value="gcash">
+        <span>GCash</span>
+    </label>
+
+    <label class="radio-option">
+        <input type="radio" name="payment" value="cash">
+        <span>Cash</span>
+    </label>
+
+    <label class="radio-option">
+        <input type="radio" name="payment" value="card">
+        <span>Card</span>
+    </label>
+    </div>
+
+            <div class="order-buttons">
+                <button type="submit" class="confirm-btn">Confirm Order</button>
+            </div>
+
+        </form>
+
+        </div>
+        </section>
+
+<footer>
+    <h3>JAW AUTOMOTIVE</h3>
+    <p>Automotive Parts for your Vehicle!</p>
+    <p>📞 09876543211 | ✉ jawautomotive@gmail.com</p>
+    <p>© 2026 JAW AUTOMOTIVE. All Rights Reserved.</p>
+    <p>Leybag, Ezekiel - Caniya, Allan - Maliaot, Wilson</p>
+</footer>
+
+</body>
+</html>
